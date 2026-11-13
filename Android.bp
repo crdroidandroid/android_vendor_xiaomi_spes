@@ -21066,3 +21066,20 @@ install_symlink {
     installed_location: "lib64/libq3dtools_adreno.so",
     symlink_target: "/vendor/lib64/egl/libq3dtools_adreno.so",
 }
+cc_prebuilt_library_shared {
+    name: "libstfaceunlockppl",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libstfaceunlockppl.so",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    vendor: true,
+}
